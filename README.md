@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Iago Macarini 👋</h1>
 
 <p align="center">
-  <i>Computer Engineering student · Automation Developer · Brazil 🇧🇷</i>
+  <i>Computer Engineering · Automation Developer · Brazil 🇧🇷</i>
 </p>
 
 <p align="center">
