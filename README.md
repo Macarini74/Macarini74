@@ -14,7 +14,7 @@
 
 ## 🙋 About me
 
-- 🎓 Studying **Computer Engineering** at the Federal University of Technology - Paraná (UTFPR), Brazil
+- 🎓 **Graduated in Computer Engineering** from the Federal University of Technology - Paraná (UTFPR), Brazil (December 2026)
 - 💼 Working as an **automation developer**, building solutions that make processes faster and more reliable
 - 🔭 Currently using **Python** and **Power BI** day to day
 - 🌱 Always learning and looking for ways to turn repetitive work into automated work
